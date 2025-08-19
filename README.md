@@ -1,3 +1,6 @@
+# 🚀 This project is published here:
+[Click here to go to the live site](https://james-g-wrightson.github.io/med_chat.github.io/)
+
 # Background
 The aim of this analysis was to develop a method to use unsupervised topic modelling to model the patient side of a medical chat conversation. The research question was: Can I model the reasons patients visited (/spoke to) their physician?
 
